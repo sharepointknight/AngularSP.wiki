@@ -4,9 +4,9 @@ Below are all the currently implemented methods for access the REST services of 
 
 ### AddFileToLibrary
 This method will add the file to the desired SharePoint library. This is helpful for HTML 5 file upload scenarios.
-{{
-AddFileToLibrary(listName, webUrl, fileName, file)
-}}
+
+    AddFileToLibrary(listName, webUrl, fileName, file)
+
 **Parameters**
 * listName - Name of the library where the file will be added.
 * webUrl - String value of the URL of the site, if null or an empty string is passed the service will get the current context URL from SharePoint's context variable.
@@ -15,9 +15,9 @@ AddFileToLibrary(listName, webUrl, fileName, file)
 
 ### AddUsertoGroup
 This method will add the specified user to a group.
-{{
-AddUsertoGroup(groupId, loginName, webUrl)
-}}
+
+    AddUsertoGroup(groupId, loginName, webUrl)
+
 **Parameters**
 * groupId - Numeric ID of the group where the user should be added.
 * loginName - String value of the login name of the user to add to the group.
@@ -25,41 +25,41 @@ AddUsertoGroup(groupId, loginName, webUrl)
 
 ### CreateListItem
 This method will create a list item in the list specified.
-{{
-CreateListItem(listName, webUrl, item)
-}}
+
+    CreateListItem(listName, webUrl, item)
+
 **Parameters**
 * listName - String value of the name of the list where the item will be created.
 * webUrl - String value of the URL of the site to find the list, if null or an empty string is passed the service will get the current context URL from SharePoint's context variable
 * item - Object with properties for each field to set. Included below is an example of setting the Title and a custom field.
-{{
+
      var obj = { 
           Title: 'Test Title', 
           MyCustomField: 'Testing'
      }
-}}
+
 
 ### CreateSubSite
 This method will create a sub site under the specified site.
-{{
-CreateSubSite(options, webUrl)
-}}
+
+    CreateSubSite(options, webUrl)
+
 **Parameters**
 * options - Object with the following properties
-{{
+
      siteUrl: "UrlForSite",
      siteName: "NameOfTheNewSite",
      siteDescription: "DescriptionOfTheSite",
      siteTemplate: "TemplateOfTheNewSite",
      uniquePermissions: true|false
-}}
+
 * webUrl - String value of the URL of the parent site, if null or an empty string is passed the service will get the current context URL from SharePoint's context variable
 
 ### DeleteListItem
 This method will delete a list item by ID from the list specified.
-{{
-DeleteListItem(itemId, listName, webUrl)
-}}
+
+    DeleteListItem(itemId, listName, webUrl)
+
 **Parameters**
 * itemID - Numeric ID of the list item to delete.
 * listName - String value of the name of the list where the item will be deleted.
@@ -67,9 +67,9 @@ DeleteListItem(itemId, listName, webUrl)
 
 ### GetGroup
 This method will get a SharePoint group by name.
-{{
-GetGroup(groupName, includeMembers, webUrl)
-}}
+
+    GetGroup(groupName, includeMembers, webUrl)
+
 **Parameters**
 * groupName - Name of the SharePoint Group to retrieve.
 * includeMembers - Boolean of whether to also pull group members or just return group information.
@@ -77,9 +77,9 @@ GetGroup(groupName, includeMembers, webUrl)
 
 ### GetItemById
 This method will get a list item by ID from the list specified.
-{{
-GetItemById(itemId, listName, webUrl)
-}}
+
+    GetItemById(itemId, listName, webUrl)
+
 **Parameters**
 * itemID - Numeric ID of the list item to retreive
 * listName - String value of the name of the list where the item will be created.
